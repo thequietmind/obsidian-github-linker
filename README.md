@@ -48,7 +48,7 @@ If nothing is selected, the selection does not match a supported format, or no d
 
 ### Manual installation
 
-1. Download `main.js` and `manifest.json` from the latest release (or build them yourself, see below).
+1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/thequietmind/obsidian-github-linker/releases/latest) (or build them yourself, see below).
 2. Create the folder `<your-vault>/.obsidian/plugins/github-pr-linker/`.
 3. Copy `main.js` and `manifest.json` into that folder.
 4. In Obsidian, open **Settings → Community plugins**, refresh the list of installed plugins, and enable **GitHub PR Linker**.
